@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">About Sultan Zaib</title><desc id="d">A modern dark card describing backend engineering focus.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08152d"/><stop offset="1" stop-color="#101c3b"/></linearGradient><linearGradient id="l"><stop stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient></defs>
+<rect x="3" y="3" width="1194" height="294" rx="26" fill="url(#g)" stroke="url(#l)" stroke-width="3"/>
+<text x="48" y="70" fill="#f8fafc" font-family="Arial,sans-serif" font-size="34" font-weight="800">ABOUT ME</text>
+<text x="50" y="122" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="22">Software Engineer focused on Python and Django backend engineering.</text>
+<text x="50" y="160" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="22">I build database-driven applications, REST APIs and secure backend workflows.</text>
+<text x="50" y="198" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="22">I enjoy solving practical problems, debugging and continuously improving.</text>
+<rect x="50" y="226" width="380" height="44" rx="22" fill="#0b2a5a" stroke="#247bff"/>
+<text x="240" y="255" text-anchor="middle" fill="#60a5fa" font-family="Arial,sans-serif" font-size="20" font-weight="700">CODE  •  LEARN  •  BUILD  •  GROW</text>
+<circle cx="1080" cy="145" r="80" fill="none" stroke="#247bff" stroke-width="2" opacity=".45"/><circle cx="1080" cy="145" r="58" fill="none" stroke="#ff354f" stroke-width="2" opacity=".55"/>
+<path d="M1037 145h86M1080 102v86" stroke="#38bdf8" stroke-width="3" opacity=".7"/>
+</svg>
