@@ -1,0 +1,28 @@
+# Sultan Zaib — GitHub Profile README
+
+## Upload instructions
+
+1. Open https://github.com/szofficiall/szofficiall
+2. Replace the repository-root `README.md` with this package's `README.md`.
+3. Upload the complete `assets/` folder without changing its name or structure.
+4. Commit the changes to the default branch.
+5. Open https://github.com/szofficiall to review the profile.
+
+## Included files
+
+- `README.md`
+- `assets/hero.svg`
+- `assets/about-life.svg`
+- `assets/stack.svg`
+- `assets/id-dashboard.svg`
+- `assets/connect.svg`
+- `assets/id.png` — stylized portrait used in the SVG artwork
+- `assets/original-photo.png` — original uploaded photo for optional future edits
+
+The SVG artwork is self-contained and embeds the stylized portrait where needed. The README also uses GitHub statistics widgets, which are loaded by their respective public services.
+
+## Notes
+
+- The profile uses the supplied GitHub, LinkedIn and email details.
+- The four project links are the exact repository URLs supplied.
+- No contribution counts or other personal metrics have been hardcoded.
